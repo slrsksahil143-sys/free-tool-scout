@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-11-29 20:07:35 UTC** | Total scouted: **115** | New this run: **0**
+Last updated: **2026-11-30 07:02:41 UTC** | Total scouted: **116** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -33,6 +33,7 @@ Last updated: **2026-11-29 20:07:35 UTC** | Total scouted: **115** | New this ru
 | **[ai-agent-book](https://github.com/bojieli/ai-agent-book)** | AI & Automation | Python | ⭐ 53515 | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 |
 | **[chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** | MCP Servers | TypeScript | ⭐ 53435 | Chrome DevTools for coding agents |
 | **[cherry-studio](https://github.com/CherryHQ/cherry-studio)** | AI & Automation | TypeScript | ⭐ 52540 | AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs |
+| **[cypress](https://github.com/cypress-io/cypress)** | Workflow & Web Utilities | TypeScript | ⭐ 51053 | Fast, easy and reliable testing for anything that runs in a browser. |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | AI & Automation | Python | ⭐ 48961 | Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat apps |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | AI & Automation | Python | ⭐ 47373 | Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install. |
 | **[siyuan](https://github.com/siyuan-note/siyuan)** | AI & Automation | TypeScript | ⭐ 46741 | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
