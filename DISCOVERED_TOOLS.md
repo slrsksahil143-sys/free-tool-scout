@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-06 06:32:43 UTC** | Total scouted: **117** | New this run: **0**
+Last updated: **2026-12-06 20:03:07 UTC** | Total scouted: **118** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -41,6 +41,7 @@ Last updated: **2026-12-06 06:32:43 UTC** | Total scouted: **117** | New this ru
 | **[reactive-resume](https://github.com/reactive-resume/reactive-resume)** | MCP Servers | TypeScript | ⭐ 44221 | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
 | **[DeepTutor](https://github.com/HKUDS/DeepTutor)** | Developer & CLI Tools | Python | ⭐ 41146 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
 | **[Codewhale](https://github.com/codewhale-hq/Codewhale)** | AI & Automation | Rust | ⭐ 41079 | Open-source Rust agent engine and terminal client for Codewhale, with provider choice, tools, approvals and receipts. |
+| **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** | AI & Automation | Dart | ⭐ 39573 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
 | **[UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)** | MCP Servers | TypeScript | ⭐ 39258 | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
 | **[CopilotKit](https://github.com/CopilotKit/CopilotKit)** | AI & Automation | TypeScript | ⭐ 37985 | The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol |
 | **[browser](https://github.com/lightpanda-io/browser)** | Workflow & Web Utilities | Zig | ⭐ 36279 | Lightpanda: the headless browser designed for AI and automation |
