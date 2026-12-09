@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-08 17:52:21 UTC** | Total scouted: **118** | New this run: **0**
+Last updated: **2026-12-09 03:26:55 UTC** | Total scouted: **119** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -119,6 +119,7 @@ Last updated: **2026-12-08 17:52:21 UTC** | Total scouted: **118** | New this ru
 | **[ai-renamer](https://github.com/ozgrozer/ai-renamer)** | Developer & CLI Tools | JavaScript | ⭐ 2130 | A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their contents |
 | **[academic-ai-prompt](https://github.com/bohyy/academic-ai-prompt)** | Open-Source Productivity | N/A | ⭐ 2093 | 一套为研究生和学术研究者设计的完整AI Prompt库  📖 包含内容： ✨ 40+ 精心设计的AI Prompt ✨ 论文选题系统方法（生成、评估、论证） ✨ 论文查找快速方案（8个不同方案） ✨ 文献综述框架和工具 ✨ Excel自动评估表格 ✨ 3个完整的论证模板  🚀 核心优势： ⚡ 节省时间 50-70%（选题3-5天而不是2-3周） 🎯 科学方法（基于系统的5维度评估体系） 💡 即插即用（所有Prompt直接复制可用） 📚 全流程覆盖（从选题到出版的完整方案）  🎓 适用人群： 👨‍🎓 硕士研究生 \| 博士研究生 \| 本科毕业设计 \| 学术研究者 \| 内容创作者   |
 | **[windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager)** | Open-Source Productivity | Haskell | ⭐ 2069 | Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions. |
+| **[Girru](https://github.com/Dpro-at/Girru)** | Open-Source Productivity | TypeScript | ⭐ 2005 | Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. |
 | **[amazon-q-developer-cli](https://github.com/aws/amazon-q-developer-cli)** | Open-Source Productivity | Rust | ⭐ 1980 | ✨ Agentic chat experience in your terminal. Build applications using natural language. |
 | **[ClipCascade](https://github.com/Sathvik-Rao/ClipCascade)** | Open-Source Productivity | Python | ⭐ 1943 | ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required. |
 | **[synthadoc](https://github.com/axoviq-ai/synthadoc)** | Developer & CLI Tools | Python | ⭐ 1802 | Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-managed and self-improved without the use of any tools. |

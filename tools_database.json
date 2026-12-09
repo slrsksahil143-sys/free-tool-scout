@@ -1178,5 +1178,15 @@
     "language": "Dart",
     "category": "AI & Automation",
     "first_seen": "2026-12-06 20:03:07 UTC"
+  },
+  "Dpro-at/Girru": {
+    "name": "Girru",
+    "full_name": "Dpro-at/Girru",
+    "url": "https://github.com/Dpro-at/Girru",
+    "description": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+    "stars": 2005,
+    "language": "TypeScript",
+    "category": "Open-Source Productivity",
+    "first_seen": "2026-12-09 03:26:55 UTC"
   }
 }
