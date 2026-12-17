@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-17 12:38:10 UTC** | Total scouted: **119** | New this run: **0**
+Last updated: **2026-12-17 21:53:09 UTC** | Total scouted: **120** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -114,6 +114,7 @@ Last updated: **2026-12-17 12:38:10 UTC** | Total scouted: **119** | New this ru
 | **[TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** | Open-Source Productivity | Python | ⭐ 2943 | Experience-Driven Black-Box Cost Control for Coding Agents |
 | **[ccs](https://github.com/kaitranntt/ccs)** | Developer & CLI Tools | TypeScript | ⭐ 2886 | Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboard, remote proxy support, WebSearch fallback. Zero-config to production-ready. |
 | **[tach](https://github.com/tach-org/tach)** | Open-Source Productivity | Rust | ⭐ 2839 | A Python tool to visualize + enforce dependencies, using modular architecture 🌎 Open source 🐍 Installable via pip 🔧 Able to be adopted incrementally - ⚡ Implemented with no runtime impact ♾️ Interoperable with your existing systems 🦀 Written in rust |
+| **[awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps)** | Open-Source Productivity | Shell | ⭐ 2604 | Discover the best mac apps |
 | **[CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI)** | Developer & CLI Tools | TypeScript | ⭐ 2511 | CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️ |
 | **[autodoc](https://github.com/context-labs/autodoc)** | Developer & CLI Tools | TypeScript | ⭐ 2372 | Experimental toolkit for auto-generating codebase documentation using LLMs |
 | **[ai-renamer](https://github.com/ozgrozer/ai-renamer)** | Developer & CLI Tools | JavaScript | ⭐ 2130 | A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their contents |

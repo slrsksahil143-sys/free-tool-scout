@@ -1188,5 +1188,15 @@
     "language": "TypeScript",
     "category": "Open-Source Productivity",
     "first_seen": "2026-12-09 03:26:55 UTC"
+  },
+  "open-saas-directory/awesome-native-macosx-apps": {
+    "name": "awesome-native-macosx-apps",
+    "full_name": "open-saas-directory/awesome-native-macosx-apps",
+    "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+    "description": "Discover the best mac apps",
+    "stars": 2604,
+    "language": "Shell",
+    "category": "Open-Source Productivity",
+    "first_seen": "2026-12-17 21:53:09 UTC"
   }
 }
