@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-19 11:39:57 UTC** | Total scouted: **120** | New this run: **0**
+Last updated: **2026-12-19 16:43:12 UTC** | Total scouted: **121** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -18,6 +18,7 @@ Last updated: **2026-12-19 11:39:57 UTC** | Total scouted: **120** | New this ru
 | **[OpenHands](https://github.com/OpenHands/OpenHands)** | Developer Utilities | TypeScript | ⭐ 90789 | 🙌 OpenHands: AI-Driven Development |
 | **[worldmonitor](https://github.com/koala73/worldmonitor)** | MCP Servers | TypeScript | ⭐ 88357 | Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface |
 | **[Scrapling](https://github.com/D4Vinci/Scrapling)** | MCP Servers | Python | ⭐ 87175 | 🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev |
+| **[last30days-skill](https://github.com/mvanhorn/last30days-skill)** | MCP Servers | Python | ⭐ 85833 | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
 | **[rtk](https://github.com/rtk-ai/rtk)** | Open-Source Productivity | Rust | ⭐ 82974 | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies |
 | **[archify](https://github.com/tt-a1i/archify)** | Developer Utilities | JavaScript | ⭐ 82831 | Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more. |
 | **[hoppscotch](https://github.com/hoppscotch/hoppscotch)** | Developer Utilities | TypeScript | ⭐ 80614 | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia |

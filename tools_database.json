@@ -1198,5 +1198,15 @@
     "language": "Shell",
     "category": "Open-Source Productivity",
     "first_seen": "2026-12-17 21:53:09 UTC"
+  },
+  "mvanhorn/last30days-skill": {
+    "name": "last30days-skill",
+    "full_name": "mvanhorn/last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "stars": 85833,
+    "language": "Python",
+    "category": "MCP Servers",
+    "first_seen": "2026-12-19 16:43:12 UTC"
   }
 }
