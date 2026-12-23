@@ -1218,5 +1218,15 @@
     "language": "Python",
     "category": "MCP & Protocol Tools",
     "first_seen": "2026-12-21 14:35:36 UTC"
+  },
+  "walidboulanouar/freefall": {
+    "name": "freefall",
+    "full_name": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 41125,
+    "language": "Python",
+    "category": "AI & Automation",
+    "first_seen": "2026-12-23 13:20:20 UTC"
   }
 }

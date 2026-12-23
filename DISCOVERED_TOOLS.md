@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-23 05:19:22 UTC** | Total scouted: **122** | New this run: **0**
+Last updated: **2026-12-23 13:20:20 UTC** | Total scouted: **123** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -41,6 +41,7 @@ Last updated: **2026-12-23 05:19:22 UTC** | Total scouted: **122** | New this ru
 | **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** | MCP & Protocol Tools | C | ⭐ 46480 | High-performance code intelligence MCP server. Indexes codebases into a persistent knowledge graph — average repo in milliseconds. 158 languages, sub-ms queries, 99% fewer tokens. Single static binary, zero dependencies. |
 | **[reactive-resume](https://github.com/reactive-resume/reactive-resume)** | MCP Servers | TypeScript | ⭐ 44221 | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
 | **[DeepTutor](https://github.com/HKUDS/DeepTutor)** | Developer & CLI Tools | Python | ⭐ 41146 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
+| **[freefall](https://github.com/walidboulanouar/freefall)** | AI & Automation | Python | ⭐ 41125 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. |
 | **[Codewhale](https://github.com/codewhale-hq/Codewhale)** | AI & Automation | Rust | ⭐ 41079 | Open-source Rust agent engine and terminal client for Codewhale, with provider choice, tools, approvals and receipts. |
 | **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** | AI & Automation | Dart | ⭐ 39573 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
 | **[UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)** | MCP Servers | TypeScript | ⭐ 39258 | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
