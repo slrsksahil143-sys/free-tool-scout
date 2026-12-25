@@ -1228,5 +1228,15 @@
     "language": "Python",
     "category": "AI & Automation",
     "first_seen": "2026-12-23 13:20:20 UTC"
+  },
+  "open-free-llm-api/awesome-freellm-apis": {
+    "name": "awesome-freellm-apis",
+    "full_name": "open-free-llm-api/awesome-freellm-apis",
+    "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+    "description": "296+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
+    "stars": 7029,
+    "language": "N/A",
+    "category": "Developer & CLI Tools",
+    "first_seen": "2026-12-25 22:35:38 UTC"
   }
 }
