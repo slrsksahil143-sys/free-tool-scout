@@ -1238,5 +1238,15 @@
     "language": "N/A",
     "category": "Developer & CLI Tools",
     "first_seen": "2026-12-25 22:35:38 UTC"
+  },
+  "CopilotKit/OpenBot": {
+    "name": "OpenBot",
+    "full_name": "CopilotKit/OpenBot",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "stars": 16896,
+    "language": "TypeScript",
+    "category": "Workflow & Web Utilities",
+    "first_seen": "2026-12-27 12:51:04 UTC"
   }
 }

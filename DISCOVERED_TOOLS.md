@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-27 04:53:46 UTC** | Total scouted: **124** | New this run: **0**
+Last updated: **2026-12-27 12:51:04 UTC** | Total scouted: **125** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -79,6 +79,7 @@ Last updated: **2026-12-27 04:53:46 UTC** | Total scouted: **124** | New this ru
 | **[moli](https://github.com/lexmount/moli)** | Workflow & Web Utilities | Rust | ⭐ 17699 | Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust |
 | **[mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)** | MCP & Protocol Tools | Jupyter Notebook | ⭐ 17439 | This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration. |
 | **[ego-lite](https://github.com/citrolabs/ego-lite)** | Workflow & Web Utilities | JavaScript | ⭐ 17257 | The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config. |
+| **[OpenBot](https://github.com/CopilotKit/OpenBot)** | Workflow & Web Utilities | TypeScript | ⭐ 16896 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. |
 | **[web-ui](https://github.com/browser-use/web-ui)** | Workflow & Web Utilities | Python | ⭐ 16611 | 🖥️ Run AI Agent in your browser. |
 | **[unity-mcp](https://github.com/CoplayDev/unity-mcp)** | MCP & Protocol Tools | C# | ⭐ 14891 | Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity. |
 | **[notesnook](https://github.com/streetwriters/notesnook)** | Open-Source Productivity | TypeScript | ⭐ 14742 | A fully open source & end-to-end encrypted note taking alternative to Evernote. |
