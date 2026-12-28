@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-28 05:22:30 UTC** | Total scouted: **125** | New this run: **0**
+Last updated: **2026-12-28 15:52:52 UTC** | Total scouted: **126** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -84,6 +84,7 @@ Last updated: **2026-12-28 05:22:30 UTC** | Total scouted: **125** | New this ru
 | **[unity-mcp](https://github.com/CoplayDev/unity-mcp)** | MCP & Protocol Tools | C# | ⭐ 14891 | Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity. |
 | **[notesnook](https://github.com/streetwriters/notesnook)** | Open-Source Productivity | TypeScript | ⭐ 14742 | A fully open source & end-to-end encrypted note taking alternative to Evernote. |
 | **[omniget](https://github.com/tonhowtf/omniget)** | MCP & Protocol Tools | Rust | ⭐ 14359 | Free, open source video downloader for Windows, macOS and Linux that AI agents can drive. Downloads from YouTube, Instagram, TikTok, X, Reddit, torrents and the sites yt-dlp supports. Its MCP server lets Claude Code, Cursor and Codex queue downloads, and it runs Claude Code, Codex, Gemini CLI and Ollama as agents. |
+| **[niubigeo](https://github.com/Albert-Weasker/niubigeo)** | MCP & Protocol Tools | TypeScript | ⭐ 11468 | Open-source GEO & AI visibility CLI, TypeScript SDK, GitHub Action & B2B lead finder for ChatGPT, Perplexity, Claude, Gemini & Asian AI (niubigeo.ai). |
 | **[holaOS](https://github.com/holaboss-ai/holaOS)** | MCP & Protocol Tools | TypeScript | ⭐ 11452 | Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leaves your machines. |
 | **[f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** | MCP & Protocol Tools | Python | ⭐ 11131 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. |
 | **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** | MCP & Protocol Tools | Python | ⭐ 11058 | Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. |

@@ -1248,5 +1248,15 @@
     "language": "TypeScript",
     "category": "Workflow & Web Utilities",
     "first_seen": "2026-12-27 12:51:04 UTC"
+  },
+  "Albert-Weasker/niubigeo": {
+    "name": "niubigeo",
+    "full_name": "Albert-Weasker/niubigeo",
+    "url": "https://github.com/Albert-Weasker/niubigeo",
+    "description": "Open-source GEO & AI visibility CLI, TypeScript SDK, GitHub Action & B2B lead finder for ChatGPT, Perplexity, Claude, Gemini & Asian AI (niubigeo.ai).",
+    "stars": 11468,
+    "language": "TypeScript",
+    "category": "MCP & Protocol Tools",
+    "first_seen": "2026-12-28 15:52:52 UTC"
   }
 }
