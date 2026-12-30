@@ -1258,5 +1258,15 @@
     "language": "TypeScript",
     "category": "MCP & Protocol Tools",
     "first_seen": "2026-12-28 15:52:52 UTC"
+  },
+  "Rover1218/PixelPerch": {
+    "name": "PixelPerch",
+    "full_name": "Rover1218/PixelPerch",
+    "url": "https://github.com/Rover1218/PixelPerch",
+    "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+    "stars": 2979,
+    "language": "Rust",
+    "category": "Open-Source Productivity",
+    "first_seen": "2026-12-30 05:32:41 UTC"
   }
 }
