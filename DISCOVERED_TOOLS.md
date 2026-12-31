@@ -1,6 +1,6 @@
 # 🛠️ 24/7 Discovered Free & Open-Source Tools
 
-Last updated: **2026-12-31 14:03:35 UTC** | Total scouted: **127** | New this run: **0**
+Last updated: **2026-12-31 23:16:19 UTC** | Total scouted: **128** | New this run: **1**
 
 
 | Tool | Category | Language | Stars | Description |
@@ -46,6 +46,7 @@ Last updated: **2026-12-31 14:03:35 UTC** | Total scouted: **127** | New this ru
 | **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** | AI & Automation | Dart | ⭐ 39573 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
 | **[UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)** | MCP Servers | TypeScript | ⭐ 39258 | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
 | **[CopilotKit](https://github.com/CopilotKit/CopilotKit)** | AI & Automation | TypeScript | ⭐ 37985 | The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol |
+| **[UniversalThroat](https://github.com/babysor/UniversalThroat)** | MCP Servers | Rust | ⭐ 36844 | A voice you can play — real-time 3D physical vocal tract in Rust & WASM. |
 | **[browser](https://github.com/lightpanda-io/browser)** | Workflow & Web Utilities | Zig | ⭐ 36279 | Lightpanda: the headless browser designed for AI and automation |
 | **[next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)** | MCP Servers | TypeScript | ⭐ 36274 | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. |
 | **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** | AI & Automation | Python | ⭐ 36142 | "Vibe-Trading: Your Personal Trading Agent" |

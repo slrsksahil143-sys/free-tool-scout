@@ -1268,5 +1268,15 @@
     "language": "Rust",
     "category": "Open-Source Productivity",
     "first_seen": "2026-12-30 05:32:41 UTC"
+  },
+  "babysor/UniversalThroat": {
+    "name": "UniversalThroat",
+    "full_name": "babysor/UniversalThroat",
+    "url": "https://github.com/babysor/UniversalThroat",
+    "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+    "stars": 36844,
+    "language": "Rust",
+    "category": "MCP Servers",
+    "first_seen": "2026-12-31 23:16:19 UTC"
   }
 }
