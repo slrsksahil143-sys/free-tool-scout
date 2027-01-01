@@ -1278,5 +1278,15 @@
     "language": "Rust",
     "category": "MCP Servers",
     "first_seen": "2026-12-31 23:16:19 UTC"
+  },
+  "babysor/UniThroat": {
+    "name": "UniThroat",
+    "full_name": "babysor/UniThroat",
+    "url": "https://github.com/babysor/UniThroat",
+    "description": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+    "stars": 36850,
+    "language": "Rust",
+    "category": "MCP Servers",
+    "first_seen": "2027-01-01 14:42:36 UTC"
   }
 }
